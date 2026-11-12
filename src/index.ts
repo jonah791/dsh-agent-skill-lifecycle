@@ -166,6 +166,7 @@ export function apply(ctx: Context, config: Config): void {
 
   const lifecycleTool: ToolDefinition = defineTool({
     name: 'skill_lifecycle',
+    deferLoading: true,
     description:
       '技能生命周期（读+显式流转）：Beta(1,1) 后验 η + candidate/active/archived 三态。'
       + 'action=sync 扫描技能目录纳入新技能（不删任何文件）；list 按 η 升序列出（最该关注的在前）；'
